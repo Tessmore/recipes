@@ -15,11 +15,13 @@ Add a file such as `recipes/my-recipe.json`. The file name becomes the URL (`#/m
     "time": "mid",
     "servings": 2,
     "ingredients": ["150 g parelcouscous"],
-    "sideIngredients": {
-        "title": "Pesto",
-        "note": "Optional remark",
-        "items": ["40 g parmezaanse kaas"]
-    },
+    "sideIngredients": [
+        {
+            "title": "Pesto",
+            "note": "Optional remark",
+            "items": ["40 g parmezaanse kaas"]
+        }
+    ],
     "steps": ["First step", "Second step"]
 }
 ```
@@ -33,7 +35,7 @@ Add a file such as `recipes/my-recipe.json`. The file name becomes the URL (`#/m
 | `time`            | yes      | `short`, `mid` or `long`                  |
 | `servings`        | no       | number of people                          |
 | `ingredients`     | yes      | list of text                              |
-| `sideIngredients` | no       | `title`, optional `note`, list of `items` |
+| `sideIngredients` | no       | list of `title`, optional `note`, `items` |
 | `steps`           | yes      | list of text                              |
 
 ## Search

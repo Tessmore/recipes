@@ -19,7 +19,8 @@ export interface RecipeFile {
     time: CookTime;
     servings?: number;
     ingredients: string[];
-    sideIngredients?: SideIngredients;
+    /** Extra components of the dish, such as a sauce or a side dish, each with its own ingredients. */
+    sideIngredients?: SideIngredients[];
     steps: string[];
 }
 

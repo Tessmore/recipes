@@ -18,8 +18,14 @@ function validate(data: unknown): string[] {
     if (!isStringArray(recipe.ingredients)) errors.push("ingredients must be a list of strings");
     if (!isStringArray(recipe.steps)) errors.push("steps must be a list of strings");
     if (recipe.sideIngredients !== undefined) {
-        if (typeof recipe.sideIngredients?.title !== "string") errors.push("sideIngredients.title is required");
-        if (!isStringArray(recipe.sideIngredients?.items)) errors.push("sideIngredients.items must be a list of strings");
+        if (!Array.isArray(recipe.sideIngredients)) {
+            errors.push("sideIngredients must be a list");
+        } else {
+            recipe.sideIngredients.forEach((side, index) => {
+                if (typeof side?.title !== "string") errors.push(`sideIngredients[${index}].title is required`);
+                if (!isStringArray(side?.items)) errors.push(`sideIngredients[${index}].items must be a list of strings`);
+            });
+        }
     }
 
     return errors;

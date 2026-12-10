@@ -1,0 +1,38 @@
+{
+    "title": "Miso roasted tofu bowl with sweet chilli broccoli and coconut edamame smash",
+    "description": "Miso roasted tofu, charred sweet chilli broccoli, coconut and edamame smash, sesame pickled cabbage and hearty grains. Every component packed with plants, fibre and flavour: a nourishing midweek dinner.",
+    "url": "https://www.instagram.com/reel/DXrmN6ljJfk/?utm_source=ig_web_copy_link",
+    "mealType": "dinner",
+    "time": "mid",
+    "servings": 2,
+    "ingredients": [
+        "280g tofu",
+        "1 tbsp white miso",
+        "1 tbsp tamari",
+        "1 tbsp maple syrup",
+        "2 tbsp sesame oil",
+        "chilli flakes",
+        "1 packet grains (bulgur, quinoa or a mix)"
+    ],
+    "sideIngredients": [
+        {
+            "title": "Sesame cabbage",
+            "items": ["¼ red cabbage", "2 tsp rice wine vinegar", "2 tsp sugar", "½ tsp salt", "1 tbsp sesame seeds"]
+        },
+        {
+            "title": "Coconut & edamame smash",
+            "items": ["150g edamame", "150g peas", "200ml coconut milk", "2 tsp lime juice", "pinch of salt"]
+        },
+        {
+            "title": "Sweet chilli broccoli",
+            "items": ["1 small broccoli", "1 tbsp oil", "1 tbsp tamari", "1 tbsp maple syrup", "chilli flakes"]
+        }
+    ],
+    "steps": [
+        "Tear the tofu into chunks and coat in miso, tamari, maple syrup, sesame oil and chilli flakes. Roast at 200°C for 20 minutes until caramelised.",
+        "Shred the cabbage and toss with rice wine vinegar, sugar, salt and sesame seeds. Set aside to pickle.",
+        "Simmer the coconut milk with lime juice and a pinch of salt. Add the edamame and peas, cook for 3–4 minutes then mash roughly.",
+        "Char the broccoli florets in a hot pan, then toss with tamari, maple syrup and chilli flakes.",
+        "Microwave the grains and load up your bowl with all the elements. Finish with a drizzle of any extra pan juices and a sprinkle of chilli flakes."
+    ]
+}

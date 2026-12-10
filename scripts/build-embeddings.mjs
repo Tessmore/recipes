@@ -20,8 +20,7 @@ function recipeText(recipe) {
         recipe.description,
         MEAL_TYPES[recipe.mealType],
         ...(recipe.ingredients ?? []),
-        recipe.sideIngredients?.title,
-        ...(recipe.sideIngredients?.items ?? []),
+        ...(recipe.sideIngredients ?? []).flatMap((side) => [side.title, ...side.items]),
     ]
         .filter(Boolean)
         .join("\n");

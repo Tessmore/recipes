@@ -20,19 +20,21 @@
         "olijfolie extra vierge",
         "peper & zout"
     ],
-    "sideIngredients": {
-        "title": "Pesto",
-        "note": "Alternatief: ‘verse’ pesto uit de supermarkt",
-        "items": [
-            "plantje basilicum",
-            "1 handje pistachenoten, geroosterd",
-            "40 g parmezaanse kaas",
-            "olijfolie extra vierge",
-            "sap van een 0,5 citroen",
-            "0,5 tl agavesiroop",
-            "optioneel: 2 el hüttenkäse"
-        ]
-    },
+    "sideIngredients": [
+        {
+            "title": "Pesto",
+            "note": "Alternatief: ‘verse’ pesto uit de supermarkt",
+            "items": [
+                "plantje basilicum",
+                "1 handje pistachenoten, geroosterd",
+                "40 g parmezaanse kaas",
+                "olijfolie extra vierge",
+                "sap van een 0,5 citroen",
+                "0,5 tl agavesiroop",
+                "optioneel: 2 el hüttenkäse"
+            ]
+        }
+    ],
     "steps": [
         "Verwarm de oven voor op 200 graden.",
         "Kook de parelcouscous volgens de bereidingswijze op de verpakking.",

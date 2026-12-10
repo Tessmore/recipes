@@ -8,7 +8,12 @@ const MAX_SEMANTIC_RESULTS = 12;
 const KEYWORD_BONUS = 0.1;
 
 const keywordMatch = (recipe: Recipe, query: string) =>
-    [recipe.title, recipe.description, ...recipe.ingredients, ...(recipe.sideIngredients?.items ?? [])]
+    [
+        recipe.title,
+        recipe.description,
+        ...recipe.ingredients,
+        ...(recipe.sideIngredients ?? []).flatMap((side) => [side.title, ...side.items]),
+    ]
         .join(" ")
         .toLowerCase()
         .includes(query);

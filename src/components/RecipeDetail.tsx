@@ -43,17 +43,15 @@ export const RecipeDetail = ({ recipe }: { recipe: Recipe }) => (
                     <IngredientList items={recipe.ingredients} />
                 </div>
 
-                {recipe.sideIngredients && (
-                    <div className="flex flex-col gap-3 border-t border-stone-200 pt-5">
+                {recipe.sideIngredients?.map((side) => (
+                    <div key={side.title} className="flex flex-col gap-3 border-t border-stone-200 pt-5">
                         <div>
-                            <h3 className="text-lg font-semibold">{recipe.sideIngredients.title}</h3>
-                            {recipe.sideIngredients.note && (
-                                <p className="text-sm text-stone-500">{recipe.sideIngredients.note}</p>
-                            )}
+                            <h3 className="text-lg font-semibold">{side.title}</h3>
+                            {side.note && <p className="text-sm text-stone-500">{side.note}</p>}
                         </div>
-                        <IngredientList items={recipe.sideIngredients.items} />
+                        <IngredientList items={side.items} />
                     </div>
-                )}
+                ))}
             </section>
 
             <section className="flex flex-col gap-3">
