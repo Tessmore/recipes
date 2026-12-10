@@ -56,6 +56,12 @@ export const RecipeDetail = ({ recipe }: { recipe: Recipe }) => (
 
             <section className="flex flex-col gap-3">
                 <h2 className="text-xl font-semibold">Bereidingswijze</h2>
+                {recipe.steps.length === 0 && (
+                    <p className="text-stone-500">
+                        Voor dit recept zijn geen stappen uitgeschreven
+                        {recipe.url ? "; bekijk het originele recept voor de bereiding." : "."}
+                    </p>
+                )}
                 <ol className="flex flex-col gap-4">
                     {recipe.steps.map((step, index) => (
                         <li key={index} className="flex gap-4">
