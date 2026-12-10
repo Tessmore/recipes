@@ -1,0 +1,45 @@
+{
+    "title": "Smashed falafel taco’s",
+    "description": "Kleine tortilla’s met een krokant aangebakken laag kruidig kikkererwtenmengsel, afgemaakt met harissa-hummus en een frisse tomatensalsa. Vegan, vezel- en eiwitrijk en heel makkelijk te maken.",
+    "url": "https://www.instagram.com/reel/Da7JoMsAnTx/?utm_source=ig_web_copy_link",
+    "mealType": "dinner",
+    "time": "short",
+    "servings": 4,
+    "ingredients": [
+        "200 g kikkererwten (uit blik, goed afgespoeld)",
+        "1 handje verse koriander",
+        "1 groene chilipeper",
+        "2 à 3 teentjes knoflook",
+        "1 el kikkererwtenmeel",
+        "½ tl kurkuma",
+        "1 tl korianderpoeder",
+        "1 tl komijnpoeder",
+        "zout naar smaak",
+        "12 kleine tortilla’s",
+        "olie om in te bakken"
+    ],
+    "sideIngredients": [
+        {
+            "title": "Salsa",
+            "items": [
+                "1 rode ui, fijngesnipperd",
+                "2-3 tomaten, fijngesneden",
+                "2 el verse koriander, fijngehakt",
+                "1 el citroensap",
+                "zout en peper naar smaak"
+            ]
+        },
+        {
+            "title": "Harissa-hummussaus",
+            "items": ["120 g hummus", "2 tl harissapasta"]
+        }
+    ],
+    "steps": [
+        "Doe de kikkererwten, koriander, chilipeper, knoflook, kikkererwtenmeel, kurkuma, korianderpoeder, komijnpoeder en zout in de keukenmachine. Blend tot een grof, samenhangend mengsel met een beetje structuur.",
+        "Meng alle ingrediënten voor de salsa in een kom en zet apart zodat de smaken kunnen intrekken.",
+        "Roer de hummus en harissapasta door elkaar. Proef en voeg naar smaak meer harissa toe.",
+        "Verdeel het kikkererwtenmengsel over de tortilla’s en druk goed vast.",
+        "Verhit een koekenpan met wat olie op middelhoog vuur. Leg de tortilla’s met de kikkererwtenkant naar beneden en bak 3 tot 4 minuten tot goudbruin en knapperig. Draai om en warm nog 1 minuut op.",
+        "Bestrijk royaal met harissa-hummussaus, schep de salsa erop en serveer direct!"
+    ]
+}
