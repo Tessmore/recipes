@@ -38,6 +38,14 @@ Add a file such as `recipes/my-recipe.json`. The file name becomes the URL (`#/m
 | `sideIngredients` | no       | list of `title`, optional `note`, `items` |
 | `steps`           | yes      | list of text                              |
 
+All recipes are vegetarian; fish is allowed.
+
+## Kitchen guide
+
+The cards above the recipe list (nutrients, oven and pan times, pasta & grains, tips) come from `src/guide.ts`.
+They are collected by hand from the recipes, so add a row there when a new recipe teaches something new. Each row
+links to its recipe through the `slug`.
+
 ## Search
 
 The search box matches literal text in the title, description and ingredients. With "Slim zoeken op betekenis"

@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { KitchenGuide } from "./components/KitchenGuide";
 import { RecipeDetail } from "./components/RecipeDetail";
 import { RecipeList } from "./components/RecipeList";
 import { recipes } from "./recipes";
@@ -20,6 +21,7 @@ function App() {
                 <>
                     <h1 className="mb-6 text-3xl font-bold">Recepten</h1>
                     {slug && <p className="mb-6 text-stone-500">Recept “{slug}” bestaat niet (meer).</p>}
+                    <KitchenGuide recipes={recipes} />
                     <RecipeList recipes={recipes} />
                 </>
             )}
