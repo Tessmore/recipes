@@ -38,7 +38,10 @@ Add a file such as `recipes/my-recipe.json`. The file name becomes the URL (`#/m
 
 ## Available commands
 
-- `yarn dev`: run in development mode
-- `yarn build`: create production build
-- `yarn format`: run Prettier formatting
-- `yarn deploy`: build and deploy using GitHub Pages
+Node is managed with [mise](https://mise.jdx.dev): run `mise install` once to get the version from `mise.toml`.
+
+- `npm install`: install dependencies
+- `npm run dev`: run in development mode
+- `npm run build`: create production build
+- `npm run format`: run Prettier formatting
+- `npm run deploy`: build and deploy using GitHub Pages
