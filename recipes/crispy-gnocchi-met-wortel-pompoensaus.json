@@ -1,0 +1,37 @@
+{
+    "title": "Crispy gnocchi met wortel-pompoensaus, burrata en pecannoten",
+    "description": "Goudbruin gebakken gnocchi op een gladde, romige saus van pompoen en wortel met tijm, afgemaakt met burrata, geroosterde pecannoten en eventueel wat crispy chiliolie. Vegetarisch.",
+    "url": "https://www.instagram.com/reel/DfreYIOsNst/?utm_source=ig_web_copy_link",
+    "mealType": "dinner",
+    "time": "mid",
+    "servings": 2,
+    "ingredients": ["400 g verse gnocchi", "1 el olijfolie", "peper, zout en paprikapoeder"],
+    "sideIngredients": [
+        {
+            "title": "Saus",
+            "items": [
+                "250 g (bevroren) pompoenblokjes",
+                "2 wortels",
+                "1 ui",
+                "1 teen knoflook",
+                "150 ml groentebouillon",
+                "50 ml kookroom (light)",
+                "½ tl tijm",
+                "peper en zout",
+                "olijfolie om in te bakken"
+            ]
+        },
+        {
+            "title": "Topping",
+            "items": ["1 grote bol burrata (of 2 kleine)", "25 g pecannoten", "eventueel een beetje crispy chiliolie"]
+        }
+    ],
+    "steps": [
+        "Snijd de wortel in plakjes en snipper de ui. Bak de pompoen, wortel, ui en knoflook kort aan in een pan met olijfolie.",
+        "Voeg de groentebouillon en tijm toe. Laat 15–20 minuten zachtjes koken tot de groenten helemaal zacht zijn.",
+        "Pureer alles met de kookroom tot een gladde saus. Breng op smaak met peper en zout.",
+        "Bak ondertussen de gnocchi met olijfolie, peper, zout en paprikapoeder goudbruin en crispy.",
+        "Rooster de pecannoten kort in een droge pan en hak ze grof.",
+        "Verdeel de saus over de borden, schep de gnocchi erop en maak af met burrata, pecannoten en eventueel de crispy chiliolie."
+    ]
+}
