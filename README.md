@@ -1,0 +1,44 @@
+# Recipes
+
+A small recipe site, hosted on GitHub Pages. Every recipe is one JSON file in [`recipes/`](recipes).
+
+## Adding a recipe
+
+Add a file such as `recipes/my-recipe.json`. The file name becomes the URL (`#/my-recipe`).
+
+```json
+{
+    "title": "Title of the dish",
+    "description": "One or two sentences.",
+    "url": "https://example.com/original-recipe",
+    "mealType": "dinner",
+    "time": "mid",
+    "servings": 2,
+    "ingredients": ["150 g parelcouscous"],
+    "sideIngredients": {
+        "title": "Pesto",
+        "note": "Optional remark",
+        "items": ["40 g parmezaanse kaas"]
+    },
+    "steps": ["First step", "Second step"]
+}
+```
+
+| Field             | Required | Values                                    |
+| ----------------- | -------- | ----------------------------------------- |
+| `title`           | yes      | text                                      |
+| `description`     | yes      | text                                      |
+| `url`             | no       | link to the original recipe               |
+| `mealType`        | yes      | `breakfast`, `lunch`, `dinner` or `snack` |
+| `time`            | yes      | `short`, `mid` or `long`                  |
+| `servings`        | no       | number of people                          |
+| `ingredients`     | yes      | list of text                              |
+| `sideIngredients` | no       | `title`, optional `note`, list of `items` |
+| `steps`           | yes      | list of text                              |
+
+## Available commands
+
+- `yarn dev`: run in development mode
+- `yarn build`: create production build
+- `yarn format`: run Prettier formatting
+- `yarn deploy`: build and deploy using GitHub Pages
