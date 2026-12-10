@@ -36,6 +36,19 @@ Add a file such as `recipes/my-recipe.json`. The file name becomes the URL (`#/m
 | `sideIngredients` | no       | `title`, optional `note`, list of `items` |
 | `steps`           | yes      | list of text                              |
 
+## Search
+
+The search box matches literal text in the title, description and ingredients. With "Slim zoeken op betekenis"
+switched on it also searches on meaning:
+
+- `npm run embed` (runs automatically before `dev` and `build`) turns every recipe into a vector and stores them in
+  `src/generated/embeddings.json`. Only new or changed recipes are processed. Commit this file.
+- In the browser the same model ([multilingual-e5-small](https://huggingface.co/Xenova/multilingual-e5-small)) turns
+  the search text into a vector, inside a web worker. This needs a one-time download of about 135 MB, which is why it
+  is opt-in. Nothing you type leaves the browser.
+
+The model is configured in `src/search/config.json`; changing it regenerates all vectors.
+
 ## Available commands
 
 Node is managed with [mise](https://mise.jdx.dev): run `mise install` once to get the version from `mise.toml`.

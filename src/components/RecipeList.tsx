@@ -1,6 +1,17 @@
 import { useState } from "react";
 import { COOK_TIME_LABELS, COOK_TIMES, CookTime, MEAL_TYPE_LABELS, MEAL_TYPES, MealType, Recipe } from "../types";
+import { search } from "../search/rank";
+import { SemanticStatus, useSemanticSearch } from "../search/useSemanticSearch";
 import { Badges } from "./Badges";
+
+const SEMANTIC_KEY = "semantic-search";
+
+const SEMANTIC_STATUS: Record<SemanticStatus, (progress: number) => string> = {
+    off: () => "(eenmalige download van ±135 MB)",
+    loading: (progress) => `(model laden… ${progress}%)`,
+    ready: () => "(actief)",
+    error: () => "(laden mislukt, er wordt gewoon gezocht)",
+};
 
 interface FilterProps<T extends string> {
     label: string;
@@ -33,37 +44,47 @@ function Filter<T extends string>({ label, options, labels, value, onChange }: F
 }
 
 export const RecipeList = ({ recipes }: { recipes: Recipe[] }) => {
-    const [search, setSearch] = useState("");
+    const [query, setQuery] = useState("");
     const [mealType, setMealType] = useState<MealType | null>(null);
     const [time, setTime] = useState<CookTime | null>(null);
 
-    const query = search.trim().toLowerCase();
-    const visible = recipes.filter((recipe) => {
-        if (mealType && recipe.mealType !== mealType) return false;
-        if (time && recipe.time !== time) return false;
-        if (!query) return true;
+    const [semantic, setSemantic] = useState(() => localStorage.getItem(SEMANTIC_KEY) === "on");
+    const { status, progress, scores } = useSemanticSearch(query, semantic);
 
-        const haystack = [
-            recipe.title,
-            recipe.description,
-            ...recipe.ingredients,
-            ...(recipe.sideIngredients?.items ?? []),
-        ].join(" ");
+    const toggleSemantic = (enabled: boolean) => {
+        setSemantic(enabled);
+        localStorage.setItem(SEMANTIC_KEY, enabled ? "on" : "off");
+    };
 
-        return haystack.toLowerCase().includes(query);
-    });
+    // Filter first, so the semantic ranking only compares recipes that can be shown
+    const filtered = recipes.filter(
+        (recipe) => (!mealType || recipe.mealType === mealType) && (!time || recipe.time === time),
+    );
+    const visible = search(filtered, query, scores);
 
     return (
         <>
             <div className="mb-8 flex flex-col gap-3">
                 <input
                     type="search"
-                    value={search}
-                    onChange={(event) => setSearch(event.target.value)}
-                    placeholder="Zoek op titel of ingrediënt…"
+                    value={query}
+                    onChange={(event) => setQuery(event.target.value)}
+                    placeholder={semantic ? "Zoek op titel, ingrediënt of omschrijving…" : "Zoek op titel of ingrediënt…"}
                     aria-label="Zoek recepten"
                     className="w-full rounded-lg border border-stone-300 bg-white px-4 py-2 outline-none focus:border-stone-500"
                 />
+                <label className="flex cursor-pointer flex-wrap items-center gap-2 text-sm text-stone-600">
+                    <input
+                        type="checkbox"
+                        checked={semantic}
+                        onChange={(event) => toggleSemantic(event.target.checked)}
+                        className="accent-stone-700"
+                    />
+                    <span>Slim zoeken op betekenis</span>
+                    <span className="text-stone-400" aria-live="polite">
+                        {SEMANTIC_STATUS[status](progress)}
+                    </span>
+                </label>
                 <Filter
                     label="Maaltijd"
                     options={MEAL_TYPES}

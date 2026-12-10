@@ -1,0 +1,6 @@
+{
+    "model": "Xenova/multilingual-e5-small",
+    "dtype": "q8",
+    "queryPrefix": "query: ",
+    "passagePrefix": "passage: "
+}
